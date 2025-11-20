@@ -1,0 +1,5 @@
+{
+  "name": "E-commerce Metrics Extractor",
+  "description": "A tool to extract 16 specific e-commerce performance metrics from raw text using Gemini AI.",
+  "requestFramePermissions": []
+}
